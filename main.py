@@ -9,5 +9,5 @@ def countdown(t, step):
         t = t - step
     print("end")
 seconds = int(input("Enter the number of seconds: "))
-step = int(input("How many step: "))
+step = int(input("How many steps: "))
 countdown(seconds, step)
